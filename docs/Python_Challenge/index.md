@@ -3,7 +3,7 @@
 
 **Maturalny Python** **[https://maturalnypython.pl](https://maturalnypython.pl)** to aplikacja edukacyjna w Pythonie (niceGUI) oferująca:  
 
-- bazę danych i autoryzację Google w Supabase
+- bazę danych i uwierzytelnianie użytkowników w Supabase
 - korzystanie po zalogowaniu kontem Google lub Microsoft
 - płatności poprzez Stripe  
 - wysyłkę automatycznych maili przez SMTP  
@@ -30,12 +30,12 @@ Ekran startowy aplikacji:
 Przykładowa lekcja:
 ![Przykładowa lekcja](Lekcja.JPG)
 
-### 2. Quiz dnia i Pythoniada i mapa rozwoju kompetencji
-- Quiz dnia – codzienny zestaw 20 pytań sprawdzających wiedzę z różnych zagadnień informatycznych 
-- Pythoniada – egzamin sprawdzający wiedzę, składający się z 40 pytań
+### 2. Quiz dnia, Pythoniada i mapa rozwoju kompetencji
+- **Quiz dnia** – codzienny zestaw 20 pytań sprawdzających wiedzę z różnych zagadnień informatycznych 
+- **Pythoniada** – egzamin sprawdzający wiedzę, składający się z 40 pytań
 - Możliwość przerwania i późniejszego wznowienia egzaminu
 - Automatyczne sprawdzanie odpowiedzi i podsumowanie wyników
-- Mapa rozwoju kompetencji, składająca się z 19 obszarów, które można stopniowo odblokowywać
+- **Mapa rozwoju kompetencji** – 19 obszarów tematycznych, które można stopniowo odblokowywać. Każdy obszar zawiera quiz z 10 pytaniami. Uzyskanie wyniku co najmniej 80% pozwala zaliczyć kompetencję i odblokować dostęp do kolejnych obszarów
 
 Quiz dnia:
 ![Quiz dnia](Quiz.JPG) 
@@ -81,14 +81,14 @@ Użytkownicy premium otrzymują dostęp do **dedykowanego serwera Discord**, gdz
 Aplikacja przeznaczona jest **wyłącznie do celów edukacyjnych**.  
 Jakiekolwiek wykorzystanie komercyjne wymaga pisemnej zgody właściciela.  
 
-Dla grup dostępne są elastyczne oferty – status premium nadawany jest **bezpośrednio wybranym kontom Google**, z pominięciem platformy Stripe.  
+Dla grup dostępne są elastyczne oferty – uczniowie mogą uzyskać dostęp Premium za pomocą **indywidualnych kodów dostępowych**, z pominięciem standardowego procesu płatności przez Stripe.
 
 ---
 
 ## 🛠️ Technologie
 
 - Python (niceGUI)  
-- Supabase (PostgreSQL + Google OAuth2)  
+- Supabase (PostgreSQL + uwierzytelnianie użytkowników)  
 - Stripe API (płatności)  
 - Discord API  
 - Render (hosting i cron jobs)
