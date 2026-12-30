@@ -3,7 +3,8 @@
 
 **Maturalny Python** **[https://maturalnypython.pl](https://maturalnypython.pl)** to aplikacja edukacyjna w Pythonie (niceGUI) oferująca:  
 
-- bazę danych i autoryzację Google w Supabase  
+- bazę danych i autoryzację Google w Supabase
+- korzystanie po zalogowaniu kontem Google lub Microsoft
 - płatności poprzez Stripe  
 - wysyłkę automatycznych maili przez SMTP  
 - integrację z Discordem  
@@ -16,13 +17,12 @@ Powstała przede wszystkim z myślą o **uczniach szkół średnich przygotowuj�
 
 ## 📘 Co znajdziesz w aplikacji?
 
-Szkolenie składa się z **dwóch części**:
-
 ### 1. Lekcje programowania (dostęp darmowy)
-- Dostęp po zalogowaniu kontem Google  
 - **25 lekcji** zgodnych z wymaganiami egzaminu maturalnego  
 - Przystępne wyjaśnienia i wskazówki  
-- Liczne przykłady z gotowym kodem do uruchomienia  
+- Liczne przykłady z gotowym kodem do uruchomienia
+- 6 bloków ćwiczeń utrwalających zdobytą wiedzę
+- Śledzenie postępów w nauce
 
 Ekran startowy aplikacji:
 ![Ekran startowy](Start.JPG)  
@@ -30,10 +30,24 @@ Ekran startowy aplikacji:
 Przykładowa lekcja:
 ![Przykładowa lekcja](Lekcja.JPG)
 
-### 2. Zadania maturalne (część premium)
-- Ponad **160 zadań maturalnych z informatyki (od 2014 roku)**  
-- Podpowiedzi i przykładowe rozwiązania z komentarzami  
-- Wyszukiwarka tematyczna zadań, z możliwością filtrowania wg trudności  
+### 2. Quiz dnia i Pythoniada i mapa rozwoju kompetencji
+- Quiz dnia – codzienny zestaw 20 pytań sprawdzających wiedzę z różnych zagadnień informatycznych 
+- Pythoniada – egzamin sprawdzający wiedzę, składający się z 40 pytań
+- Możliwość przerwania i późniejszego wznowienia egzaminu
+- Automatyczne sprawdzanie odpowiedzi i podsumowanie wyników
+- Mapa rozwoju kompetencji, składająca się z 19 obszarów, które można stopniowo odblokowywać
+
+Quiz dnia:
+![Quiz dnia](Quiz.JPG) 
+
+Mapa rozwoju kompetencji:
+![Mapa rozwoju](Mapa.JPG) 
+  
+### 3. Zadania maturalne (część premium)
+- Ponad **500 zadań maturalnych z informatyki (od 2014 roku)**  
+- Zadania tabelaryczne – rozwiązania w Excelu i Pythonie
+- Zadania bazodanowe (prawie 200) – rozwiązania w SQL i Pythonie
+- Wyszukiwarka tematyczna zadań z filtrowaniem według zagadnień i trudności 
 
 Przykładowe zadania maturalne:
 ![Przykładowa matura](Matura.JPG)  
@@ -47,7 +61,8 @@ Wyszukiwarka zadań:
 
 - Możliwość proponowania własnych rozwiązań zadań (po akceptacji moderatora)  
 - Komentowanie rozwiązań innych użytkowników  
-- Ocenianie rozwiązań (system polubień 👍)  
+- Ocenianie rozwiązań (system polubień 👍)
+- Dostęp do rozbudowanej bazy zadań maturalnych
 
 ---
 
@@ -77,7 +92,7 @@ Dla grup dostępne są elastyczne oferty – status premium nadawany jest **bezp
 - Stripe API (płatności)  
 - Discord API  
 - Render (hosting i cron jobs)
-- SMTP / Gmail (wysyłka automatycznych maili)
+- SMTP (wysyłka automatycznych maili)
 
 ---
 
